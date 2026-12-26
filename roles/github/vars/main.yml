@@ -58,7 +58,7 @@ github_apps:
   - name: "fzf"
     description: "🌸 A command-line fuzzy finder"
     repo: "junegunn/fzf"
-    version: 0.76.0
+    version: 0.77.0
     binary_name: "fzf"
     binary_pattern: "fzf-__VERSION__-linux_amd64.tar.gz"
 
